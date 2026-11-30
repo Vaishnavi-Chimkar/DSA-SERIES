@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Hash Table
 |  |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0387-first-unique-character-in-a-string) |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0543-diameter-of-binary-tree) |
@@ -400,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0543-diameter-of-binary-tree) |
@@ -418,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0572-subtree-of-another-tree) |
