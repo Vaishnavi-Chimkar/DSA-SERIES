@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2418-sort-the-people](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2418-sort-the-people) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2496-maximum-value-of-a-string-in-an-array) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2942-find-words-containing-character) |
 ## Backtracking
 |  |
@@ -578,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0204-count-primes) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Number Theory
 |  |
 | ------- |
