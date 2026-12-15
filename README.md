@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2798-number-of-employees-who-met-the-target](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/2942-find-words-containing-character) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/3079-find-the-sum-of-encrypted-integers) |
+| [3131-find-the-integer-added-to-array-i](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/3131-find-the-integer-added-to-array-i) |
 ## Backtracking
 |  |
 | ------- |
