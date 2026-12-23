@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0506-relative-ranks) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0566-reshape-the-matrix) |
 | [0575-distribute-candies](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0575-distribute-candies) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0605-can-place-flowers](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0605-can-place-flowers) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0037-sudoku-solver) |
 | [0463-island-perimeter](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0463-island-perimeter) |
+| [0566-reshape-the-matrix](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0566-reshape-the-matrix) |
 | [0733-flood-fill](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -528,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0867-transpose-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/1389-create-target-array-in-the-given-order) |
 | [1920-build-array-from-permutation](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/1920-build-array-from-permutation) |
