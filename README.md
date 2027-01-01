@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0228-summary-ranges) |
 | [0239-sliding-window-maximum](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0268-missing-number) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0290-word-pattern) |
@@ -565,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/Vaishnavi-Chimkar/DSA-SERIES/tree/master/0239-sliding-window-maximum) |
 ## Monotonic Queue
 |  |
